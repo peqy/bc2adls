@@ -1,3 +1,17 @@
+# PEQY demo fork - not for production use
+
+This is a demo fork of [Bertverbeek4PS/bc2adls](https://github.com/Bertverbeek4PS/bc2adls)
+maintained by [PEQY](https://peqy.ai) (qodev GmbH). The open pull requests replay **real
+historical bc2adls commits** - features that shipped with bugs that were later fixed upstream -
+so you can watch an AI reviewer built for AL catch them cold. Each demo PR links the diff
+exactly as it was originally merged; the corresponding upstream fix proves the bug was real.
+
+Do **not** install this fork in a Business Central environment - use the
+[original repository](https://github.com/Bertverbeek4PS/bc2adls) or AppSource. The MIT license
+and all copyright notices of the upstream project are preserved.
+
+---
+
 ## Appsource
 If you want to use the extension in your Business Central environment, you can install it from Microsoft Appsource:
 
